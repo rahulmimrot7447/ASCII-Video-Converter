@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+venv/
+.env
+input.mp4
+ascii_output.mp4
